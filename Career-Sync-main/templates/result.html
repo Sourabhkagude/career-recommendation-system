@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Result</title>
+    <link rel="stylesheet" href="/static/result.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <img src="/static/Logos.png" class="logo">
+        <h2>Career Recommendation System</h2>
+    </div>
+
+    <!-- Result Card -->
+    <div class="container">
+        <h1>Your Career Result</h1>
+
+        <div class="result-box">
+            <p>Recommended Career</p>
+            <h2>{{ career }}</h2>
+        </div>
+
+        <p class="note">
+            This recommendation is based on your input skills and intelligence areas.
+            Explore more about this career and grow your future!
+        </p>
+
+        <a href="/career" class="btn">Try Again</a>
+    </div>
+
+</body>
+</html>

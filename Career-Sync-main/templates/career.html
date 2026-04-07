@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Career Recommendation System</title>
+    <link rel="stylesheet" href="/static/career.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <img src="/static/Logos.png" class="logo">
+        <h2>Career Recommendation & Guidance System</h2>
+    </div>
+
+    <div class="container">
+        <h1>Find Your Perfect Career</h1>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST" action="/predict">
+
+            <div class="input-group">
+                <label>Linguistic Skills</label>
+                <input type="number" name="Linguistic" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Musical Skills</label>
+                <input type="number" name="Musical" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Bodily Skills</label>
+                <input type="number" name="Bodily" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Logical Skills</label>
+                <input type="number" name="Logical - Mathematical" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Spatial Skills</label>
+                <input type="number" name="Spatial-Visualization" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Interpersonal Skills</label>
+                <input type="number" name="Interpersonal" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Intrapersonal Skills</label>
+                <input type="number" name="Intrapersonal" min="1" max="20" required>
+            </div>
+
+            <div class="input-group">
+                <label>Naturalist Skills</label>
+                <input type="number" name="Naturalist" min="1" max="20" required>
+            </div>
+
+            <button type="submit">Predict Career</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
